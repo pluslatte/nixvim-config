@@ -28,7 +28,7 @@
           installRustc = false;
         };
         tinymist.enable = true;
-        ts_ls.enable = true;
+        tsc.enable = true;
         nixd.enable = true;
       };
 
