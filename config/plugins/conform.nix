@@ -23,6 +23,8 @@
         end
       '';
       formatters_by_ft = {
+        c = [ "clang-format" ];
+        cpp = [ "clang-format" ];
         nix = [ "nixfmt" ];
         rust = [ "rustfmt" ];
         javascript = [ "prettier" ];
@@ -39,6 +41,7 @@
         # is found
         # java
       };
+      formatters."clang-format".prepend_args = [ "--fallback-style=none" ];
     };
   };
 
