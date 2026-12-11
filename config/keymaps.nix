@@ -98,13 +98,13 @@
         desc = "Move focus to the upper window";
       };
     }
-    # Launch lazygit
+    # Open codediff
     {
       mode = "n";
       key = "<Leader>G";
-      action = "<cmd>:LazyGit<CR>";
+      action = "<cmd>CodeDiff<CR>";
       options = {
-        desc = "Launch LazyGit";
+        desc = "Open CodeDiff";
       };
     }
   ];

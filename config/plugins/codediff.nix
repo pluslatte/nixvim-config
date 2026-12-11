@@ -1,5 +1,5 @@
 {
-  plugins.lazygit = {
+  plugins.codediff = {
     enable = true;
   };
 }
